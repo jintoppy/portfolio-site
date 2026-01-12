@@ -42,23 +42,35 @@ export function Contact() {
     setIsSubmitting(true)
     setSubmitStatus('idle')
 
-    // Simulate form submission (replace with actual email service)
     try {
-      // For now, just log the data and show success
-      console.log('Form data:', data)
+      // Using Formspree to send emails
+      // Replace 'YOUR_FORM_ID' below with your actual Formspree form ID
+      const response = await fetch('https://formspree.io/f/mbddjgyv', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: data.name,
+          email: data.email,
+          message: data.message,
+          _replyto: data.email,
+          _subject: `Portfolio Contact from ${data.name}`,
+        }),
+      })
 
-      // You can integrate with services like Formspree, EmailJS, etc.
-      // Example: await fetch('https://formspree.io/f/YOUR_FORM_ID', { method: 'POST', body: JSON.stringify(data) })
+      if (response.ok) {
+        setSubmitStatus('success')
+        reset()
 
-      await new Promise((resolve) => setTimeout(resolve, 1500))
-
-      setSubmitStatus('success')
-      reset()
-
-      setTimeout(() => {
-        setSubmitStatus('idle')
-      }, 5000)
+        setTimeout(() => {
+          setSubmitStatus('idle')
+        }, 5000)
+      } else {
+        throw new Error('Failed to send message')
+      }
     } catch (error) {
+      console.error('Error sending message:', error)
       setSubmitStatus('error')
       setTimeout(() => {
         setSubmitStatus('idle')

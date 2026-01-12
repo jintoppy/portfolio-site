@@ -1,6 +1,6 @@
 export type Skill = {
   name: string
-  category: 'frontend' | 'backend' | 'devops' | 'tools' | 'other'
+  category: 'frontend' | 'backend' | 'devops' | 'tools' | 'automation' | 'other'
 }
 
 export const skills: Skill[] = [
@@ -23,11 +23,17 @@ export const skills: Skill[] = [
   // Backend
   { name: 'Node.js', category: 'backend' },
   { name: 'NestJS', category: 'backend' },
-  { name: 'n8n', category: 'backend' },
   { name: 'GraphQL', category: 'backend' },
   { name: 'Magento', category: 'backend' },
   { name: 'Adobe AEM', category: 'backend' },
   { name: 'REST API', category: 'backend' },
+
+  // Automation & Workflows
+  { name: 'n8n', category: 'automation' },
+  { name: 'Workflow Automation', category: 'automation' },
+  { name: 'Zoho Marketing', category: 'automation' },
+  { name: 'Marketing Funnels', category: 'automation' },
+  { name: 'Data Integration', category: 'automation' },
 
   // DevOps
   { name: 'Docker', category: 'devops' },
@@ -52,12 +58,12 @@ export const skills: Skill[] = [
   // AI & Other
   { name: 'LangchainJS', category: 'other' },
   { name: 'CrewAI', category: 'other' },
-  { name: 'ML Pipelines', category: 'other' },
 ]
 
 export const skillCategories = {
   frontend: 'Frontend Development',
   backend: 'Backend Development',
+  automation: 'Automation & Workflows',
   devops: 'DevOps & Cloud',
   tools: 'Tools & Testing',
   other: 'AI & Emerging Tech'

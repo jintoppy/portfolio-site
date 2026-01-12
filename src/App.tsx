@@ -4,7 +4,9 @@ import { Hero } from './components/sections/Hero'
 import { About } from './components/sections/About'
 import { Skills } from './components/sections/Skills'
 import { Experience } from './components/sections/Experience'
+import { Training } from './components/sections/Training'
 import { Projects } from './components/sections/Projects'
+import { BlogPosts } from './components/sections/BlogPosts'
 import { Contact } from './components/sections/Contact'
 
 function App() {
@@ -17,7 +19,9 @@ function App() {
         <About />
         <Skills />
         <Experience />
+        <Training />
         <Projects />
+        <BlogPosts />
         <Contact />
       </main>
 

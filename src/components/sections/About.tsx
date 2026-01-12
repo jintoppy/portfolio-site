@@ -1,68 +1,185 @@
-import { personalInfo } from '../../data/personal'
+import { useState } from 'react'
+import { motion } from 'framer-motion'
+import { FiCode, FiUsers, FiAward, FiTrendingUp, FiBookOpen, FiGlobe } from 'react-icons/fi'
 import { SectionContainer } from '../ui/SectionContainer'
 import { AnimatedSection } from '../ui/AnimatedSection'
-import { FiAward, FiUsers, FiCode } from 'react-icons/fi'
+
+const keyFacts = [
+  {
+    icon: FiCode,
+    title: '11 Years',
+    subtitle: 'Web Development',
+    description: 'Building scalable solutions across Financial, Ecommerce & HR sectors',
+    color: 'from-blue-500 to-cyan-500'
+  },
+  {
+    icon: FiUsers,
+    title: '100+ Companies',
+    subtitle: 'Corporate Training',
+    description: 'Delivered hands-on training on React, Angular, Node.js & more',
+    color: 'from-purple-500 to-pink-500'
+  },
+  {
+    icon: FiAward,
+    title: 'Azure Certified',
+    subtitle: 'Professional',
+    description: 'AZ-900 & Az-204 certifications - Cloud & Development expertise',
+    color: 'from-orange-500 to-red-500'
+  },
+  {
+    icon: FiTrendingUp,
+    title: 'n8n Expert',
+    subtitle: 'Automation Specialist',
+    description: 'Building ML pipelines & workflow automation at Narvar',
+    color: 'from-green-500 to-emerald-500'
+  },
+  {
+    icon: FiBookOpen,
+    title: 'Open Source',
+    subtitle: 'Contributor',
+    description: 'Contributions to React core, Enzyme & popular NPM packages',
+    color: 'from-indigo-500 to-blue-500'
+  },
+  {
+    icon: FiGlobe,
+    title: 'Conference Speaker',
+    subtitle: 'Community Leader',
+    description: 'Regular speaker at JSChannel, ThoughtWorks & tech meetups',
+    color: 'from-pink-500 to-rose-500'
+  }
+]
+
+function FlipCard({ fact, index }: { fact: typeof keyFacts[0]; index: number }) {
+  const [isFlipped, setIsFlipped] = useState(false)
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ delay: index * 0.1 }}
+      className="h-full"
+      style={{ perspective: '1000px' }}
+    >
+      <motion.div
+        className="relative h-full cursor-pointer"
+        style={{ transformStyle: 'preserve-3d' }}
+        animate={{ rotateY: isFlipped ? 180 : 0 }}
+        transition={{ duration: 0.6, type: 'spring' }}
+        onHoverStart={() => setIsFlipped(true)}
+        onHoverEnd={() => setIsFlipped(false)}
+        onClick={() => setIsFlipped(!isFlipped)}
+      >
+        {/* Front of card */}
+        <div
+          className="absolute w-full h-full rounded-xl p-6 shadow-lg"
+          style={{
+            backfaceVisibility: 'hidden',
+            WebkitBackfaceVisibility: 'hidden'
+          }}
+        >
+          <div className={`h-full flex flex-col items-center justify-center text-center bg-gradient-to-br ${fact.color} p-6 rounded-xl`}>
+            <fact.icon className="w-12 h-12 text-white mb-4" />
+            <h3 className="text-2xl font-bold text-white mb-2">{fact.title}</h3>
+            <p className="text-white/90 font-medium">{fact.subtitle}</p>
+            <p className="text-xs text-white/70 mt-4">Hover or tap to learn more</p>
+          </div>
+        </div>
+
+        {/* Back of card */}
+        <div
+          className="absolute w-full h-full rounded-xl p-6 shadow-lg bg-white dark:bg-[#1e293b] border-2 border-[#e2e8f0] dark:border-[#334155]"
+          style={{
+            backfaceVisibility: 'hidden',
+            WebkitBackfaceVisibility: 'hidden',
+            transform: 'rotateY(180deg)'
+          }}
+        >
+          <div className="h-full flex flex-col justify-center">
+            <fact.icon className={`w-10 h-10 mb-4 bg-gradient-to-r ${fact.color} bg-clip-text text-transparent`} style={{ WebkitTextFillColor: 'transparent' }} />
+            <h4 className="text-lg font-bold text-[#0f172a] dark:text-[#f1f5f9] mb-2">
+              {fact.title}
+            </h4>
+            <p className="text-sm text-[#64748b] dark:text-[#94a3b8] leading-relaxed">
+              {fact.description}
+            </p>
+          </div>
+        </div>
+      </motion.div>
+    </motion.div>
+  )
+}
 
 export function About() {
   return (
     <SectionContainer
       id="about"
       title="About Me"
-      subtitle="Get to know more about my journey and expertise"
+      subtitle="Hover over the cards to discover what drives my passion for web development"
     >
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-        {/* Bio Text */}
-        <AnimatedSection animation="fade-right">
-          <div className="space-y-4">
-            {personalInfo.bio.full.map((paragraph, index) => (
-              <p
-                key={index}
-                className="text-base text-[#64748b] dark:text-[#94a3b8] leading-relaxed"
-              >
-                {paragraph}
-              </p>
-            ))}
+      <div className="space-y-12">
+        {/* Interactive 3D Cards Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {keyFacts.map((fact, index) => (
+            <div key={index} className="h-64">
+              <FlipCard fact={fact} index={index} />
+            </div>
+          ))}
+        </div>
+
+        {/* Quick Bio */}
+        <AnimatedSection animation="fade-up">
+          <div className="max-w-3xl mx-auto text-center">
+            <p className="text-lg text-[#64748b] dark:text-[#94a3b8] leading-relaxed">
+              I'm a <span className="font-semibold text-[#3b82f6] dark:text-[#60a5fa]">passionate frontend developer</span> from
+              India with <span className="font-semibold text-[#3b82f6] dark:text-[#60a5fa]">11 years of experience</span> in
+              building scalable web solutions. From architecting AI-powered apps with Three.js to automating workflows
+              with n8n, I love pushing the boundaries of what's possible on the web. When I'm not coding, you'll find
+              me training development teams or contributing to open source projects.
+            </p>
           </div>
         </AnimatedSection>
 
-        {/* Highlights */}
-        <AnimatedSection animation="fade-left" delay={0.2}>
-          <div className="space-y-6">
-            <h3 className="text-2xl font-bold text-[#0f172a] dark:text-[#f1f5f9] mb-6">
-              Highlights
+        {/* Animated Timeline */}
+        <AnimatedSection animation="fade-up" delay={0.2}>
+          <div className="max-w-4xl mx-auto">
+            <h3 className="text-2xl font-bold text-center text-[#0f172a] dark:text-[#f1f5f9] mb-8">
+              My Journey So Far
             </h3>
+            <div className="relative">
+              {/* Timeline Line */}
+              <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gradient-to-b from-[#3b82f6] via-[#8b5cf6] to-[#ec4899]"></div>
 
-            <div className="space-y-4">
-              {personalInfo.highlights.map((highlight, index) => (
-                <div
-                  key={index}
-                  className="flex items-start gap-3 p-4 rounded-lg bg-[#f8fafc] dark:bg-[#1e293b] border border-[#e2e8f0] dark:border-[#334155]"
-                >
-                  <div className="mt-1">
-                    {index === 0 && <FiCode className="w-5 h-5 text-[#3b82f6] dark:text-[#60a5fa]" />}
-                    {index === 1 && <FiAward className="w-5 h-5 text-[#3b82f6] dark:text-[#60a5fa]" />}
-                    {index === 2 && <FiUsers className="w-5 h-5 text-[#3b82f6] dark:text-[#60a5fa]" />}
-                    {index > 2 && <FiCode className="w-5 h-5 text-[#3b82f6] dark:text-[#60a5fa]" />}
-                  </div>
-                  <p className="text-sm text-[#64748b] dark:text-[#94a3b8]">
-                    {highlight}
-                  </p>
-                </div>
-              ))}
-            </div>
-
-            {/* Quick Stats */}
-            <div className="grid grid-cols-2 gap-4 mt-8">
-              <div className="text-center p-6 rounded-lg bg-gradient-to-br from-[#3b82f6] to-[#2563eb] dark:from-[#60a5fa] dark:to-[#3b82f6]">
-                <div className="text-3xl font-bold text-white mb-1">
-                  {personalInfo.yearsExperience}+
-                </div>
-                <div className="text-sm text-white/90">Years Experience</div>
-              </div>
-
-              <div className="text-center p-6 rounded-lg bg-gradient-to-br from-[#8b5cf6] to-[#7c3aed] dark:from-[#a78bfa] dark:to-[#8b5cf6]">
-                <div className="text-3xl font-bold text-white mb-1">293</div>
-                <div className="text-sm text-white/90">GitHub Repos</div>
+              {/* Timeline Items */}
+              <div className="space-y-8">
+                {[
+                  { year: '2025', event: 'Sr. Engineer at Narvar - n8n & ML Pipelines' },
+                  { year: '2024', event: 'UI Architect at Webtiga - AI & Three.js' },
+                  { year: '2021', event: 'Senior Engineer at Scalable Capital - FinTech' },
+                  { year: '2016', event: 'Manager at Publicis Sapient - Leading Teams' },
+                  { year: '2014', event: 'Started Corporate Training Journey' },
+                  { year: '2012', event: 'Career Began - Building Web Solutions' }
+                ].map((item, index) => (
+                  <motion.div
+                    key={index}
+                    initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: index * 0.1 }}
+                    className={`flex items-center ${index % 2 === 0 ? 'flex-row' : 'flex-row-reverse'}`}
+                  >
+                    <div className={`w-5/12 ${index % 2 === 0 ? 'text-right pr-8' : 'text-left pl-8'}`}>
+                      <div className="inline-block bg-white dark:bg-[#1e293b] rounded-lg p-4 shadow-lg border border-[#e2e8f0] dark:border-[#334155]">
+                        <span className="text-sm font-bold text-[#3b82f6] dark:text-[#60a5fa]">{item.year}</span>
+                        <p className="text-sm text-[#64748b] dark:text-[#94a3b8] mt-1">{item.event}</p>
+                      </div>
+                    </div>
+                    <div className="w-2/12 flex justify-center">
+                      <div className="w-4 h-4 rounded-full bg-white dark:bg-[#0f172a] border-4 border-[#3b82f6] dark:border-[#60a5fa] z-10"></div>
+                    </div>
+                    <div className="w-5/12"></div>
+                  </motion.div>
+                ))}
               </div>
             </div>
           </div>
