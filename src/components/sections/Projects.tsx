@@ -51,15 +51,17 @@ export function Projects() {
 
               {/* Links */}
               <div className="flex gap-3 mt-6 pt-4 border-t border-[#e2e8f0] dark:border-[#334155]">
-                <a
-                  href={project.githubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 text-sm text-[#64748b] hover:text-[#3b82f6] dark:text-[#94a3b8] dark:hover:text-[#60a5fa] transition-colors"
-                >
-                  <FiGithub className="w-4 h-4" />
-                  <span>GitHub</span>
-                </a>
+                {project.githubUrl && (
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 text-sm text-[#64748b] hover:text-[#3b82f6] dark:text-[#94a3b8] dark:hover:text-[#60a5fa] transition-colors"
+                  >
+                    <FiGithub className="w-4 h-4" />
+                    <span>GitHub</span>
+                  </a>
+                )}
 
                 {project.npmUrl && (
                   <a

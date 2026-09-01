@@ -2,23 +2,45 @@ import type { Experience } from '../types/experience.types'
 
 export const experiences: Experience[] = [
   {
-    id: 'narvar',
-    company: 'Narvar',
-    role: 'Sr. Software Engineer',
+    id: 'rank-agent',
+    company: 'Rank Agent (Independent Product)',
+    role: 'Founder & Full Stack Engineer',
     duration: {
-      start: 'Jan 2025',
+      start: 'Mar 2026',
       end: 'Present'
     },
+    location: 'Bengaluru, India',
     description: [
-      'Developed and maintained scalable backend services using Node.js, supporting key business applications',
-      'Contributed to initial data sync pipelines using n8n to enable ML model training with richer datasets',
-      'Built and extended custom Magento modules, enhancing e-commerce integration capabilities',
-      'Performed production debugging and monitoring with Datadog, improving system reliability and visibility'
+      'Building an AI-native SEO platform for agencies end-to-end: product discovery, system architecture, full stack development, AI integration and deployment',
+      'Architected the platform using React, Next.js, Node.js and TypeScript with a modular architecture designed for scalability and future AI capabilities',
+      'Designed AI-agent workflows that automate website analysis, competitor research, keyword clustering, SEO strategy generation and technical recommendations',
+      'Built AI-assisted content generation workflows using OpenAI, Anthropic and Google Gemini for automated research, content planning and SEO-optimized article generation'
     ],
-    technologies: ['Node.js', 'n8n', 'Magento', 'Datadog', 'ML Pipelines'],
+    technologies: ['Next.js', 'React', 'Node.js', 'TypeScript', 'OpenAI', 'Anthropic', 'Google Gemini', 'MCP', 'Claude Code'],
     achievements: [
-      'Enabled data availability for ML training by implementing foundational ETL flows using n8n',
-      'Reduced critical issue resolution time by leveraging advanced observability tools'
+      'Shipped the platform to beta with SEO agencies, refining workflows against real customer feedback',
+      'Accelerated development using Claude Code and Model Context Protocol (MCP) driven engineering workflows'
+    ]
+  },
+  {
+    id: 'narvar',
+    company: 'Narvar',
+    role: 'Senior Software Engineer',
+    duration: {
+      start: 'Jan 2025',
+      end: 'Mar 2026'
+    },
+    location: 'Bengaluru, India',
+    description: [
+      'Designed and implemented automated ETL workflows using n8n to collect, transform and distribute operational data for downstream Machine Learning pipelines',
+      'Developed backend services and APIs supporting customer support workflows, improving maintainability while enabling faster delivery of new capabilities',
+      'Built and enhanced customer-facing modules using Next.js, delivering performant and scalable experiences for enterprise retail customers',
+      'Partnered with Data Science teams to understand evolving data requirements and design reliable ingestion pipelines supporting ML use cases'
+    ],
+    technologies: ['Next.js', 'Node.js', 'n8n', 'Datadog', 'ETL', 'ML Pipelines'],
+    achievements: [
+      'Replaced manual data preparation with reliable automated pipelines, unblocking AI initiatives',
+      'Used Datadog extensively for production monitoring and root cause analysis, reducing issue resolution time'
     ]
   },
   {
@@ -29,16 +51,17 @@ export const experiences: Experience[] = [
       start: 'Mar 2024',
       end: 'Nov 2024'
     },
+    location: 'Bengaluru, India',
     description: [
-      'Architected and led development of AI-powered web applications utilizing cutting-edge technologies',
-      'Designed scalable frontend architectures implementing best practices and modern development patterns',
-      'Drove technical innovation through implementation of 3D web experiences using Three.js',
-      'Led multiple teams across different projects while maintaining code quality and standards'
+      'Designed a scalable frontend architecture that became the foundation for multiple AI-powered applications',
+      'Built autonomous workflows using CrewAI, enabling multiple AI agents to collaborate on business processes and automate complex tasks',
+      'Introduced reusable architectural patterns, project structures and engineering guidelines across new projects',
+      'Developed immersive customer experiences using Three.js, enabling interactive 3D visualizations within web applications'
     ],
-    technologies: ['Three.js', 'LangchainJS', 'CrewAI', 'React', 'TypeScript', 'AI Integration'],
+    technologies: ['Three.js', 'CrewAI', 'LangchainJS', 'React', 'TypeScript', 'AI Integration'],
     achievements: [
-      'Established architectural guidelines resulting in 30% faster development cycles',
-      'Successfully integrated AI capabilities using LangchainJS and CrewAI'
+      'Reduced development effort by approximately 30% across new projects through reusable architecture',
+      'Improved consistency and accelerated feature development for AI-powered applications'
     ]
   },
   {
@@ -47,46 +70,50 @@ export const experiences: Experience[] = [
     role: 'Senior Software Engineer',
     duration: {
       start: 'Aug 2021',
-      end: 'Jul 2024'
+      end: 'Jul 2023'
     },
+    location: 'Bengaluru, India',
     description: [
-      'Delivered an advanced, high-performing financial application powered by NextJS, GraphQL, and TypeScript',
-      'Ensured the app achieved usability, functionality, and scalability goals through working closely with cross teams',
-      'Maintained a high level of code quality and done major refactoring'
+      'Delivered investment workflows using React, Next.js, GraphQL and TypeScript, contributing to features used daily by European brokerage customers',
+      'Led significant frontend refactoring initiatives that reduced technical debt and improved long-term maintainability',
+      'Improved frontend performance through continuous optimization of rendering, state management and application architecture',
+      'Collaborated closely with Product Managers, UX Designers and Backend Engineers to deliver complex financial features'
     ],
-    technologies: ['NextJS', 'GraphQL', 'TypeScript', 'React', 'Financial Systems']
+    technologies: ['Next.js', 'React', 'GraphQL', 'TypeScript', 'Financial Systems']
   },
   {
     id: 'publicis-sapient',
     company: 'Publicis Sapient',
-    role: 'Manager, Experience Technology',
+    role: 'Manager - Experience Technology',
     duration: {
       start: 'Dec 2016',
       end: 'Jul 2021'
     },
+    location: 'Bengaluru, India',
     description: [
-      'As the Frontend Technology Lead, led and managed multiple projects while mentoring a team of developers',
-      'Oversaw the development of a major project utilizing React as frontend and Adobe AEM as backend',
-      'Managed development of internal projects such as performance monitoring tools and build improvements',
-      'Implemented DevOps practices using tools such as Docker and Kubernetes to streamline development and deployment processes'
+      'Led frontend architecture for multiple enterprise applications built using React and Adobe Experience Manager (AEM)',
+      'Managed and mentored a team of 8-10 engineers, conducting technical design reviews, sprint planning, code reviews and career mentoring',
+      'Built internal engineering tools that improved build performance, simplified development workflows and enhanced developer productivity',
+      'Championed adoption of Docker, Kubernetes and modern DevOps practices across engineering teams'
     ],
     technologies: ['React', 'Adobe AEM', 'Docker', 'Kubernetes', 'DevOps', 'Performance Monitoring']
   },
   {
     id: 'thoughtworks',
-    company: 'ThoughtWorks',
+    company: 'Thoughtworks',
     role: 'UI Consultant',
     duration: {
       start: 'Nov 2014',
       end: 'Nov 2016'
     },
+    location: 'Bengaluru, India',
     description: [
-      'Developed applications using modern frontend technologies such as Angular2/4, React+Redux and NodeJS',
-      'Delivered technology training to different teams',
-      'Participated in projects from the early stages, determining key decisions',
-      'Assisted with recruitment and onboarding'
+      'Developed enterprise web applications using React, Angular and Node.js across multiple business domains',
+      'Collaborated directly with client engineering teams to design scalable application architectures and establish frontend best practices',
+      'Conducted technical workshops, internal training sessions and knowledge-sharing initiatives',
+      'Presented technical sessions at internal engineering communities and external meetups'
     ],
-    technologies: ['Angular 2/4', 'React', 'Redux', 'Node.js', 'Training & Mentoring']
+    technologies: ['React', 'Angular', 'Redux', 'Node.js', 'Training & Mentoring']
   },
   {
     id: 'accion-labs',
@@ -96,10 +123,13 @@ export const experiences: Experience[] = [
       start: 'Dec 2012',
       end: 'Oct 2014'
     },
+    location: 'Bengaluru, India',
     description: [
-      'Built development team and led successful project completion on Angular',
-      'Contributed to recruitment process to identify ideal candidates'
+      'Built and led a frontend engineering team responsible for delivering Angular-based enterprise applications',
+      'Worked closely with business stakeholders to translate requirements into scalable web solutions',
+      'Introduced frontend development practices and coding standards that improved maintainability across the team',
+      'Participated in technical hiring, candidate evaluation and onboarding, and mentored junior developers'
     ],
-    technologies: ['Angular', 'Team Building', 'Project Management']
+    technologies: ['Angular', 'JavaScript', 'Team Building', 'Mentoring']
   }
 ]

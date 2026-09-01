@@ -3,7 +3,7 @@ export type Project = {
   title: string
   description: string
   technologies: string[]
-  githubUrl: string
+  githubUrl?: string
   liveUrl?: string
   npmUrl?: string
   stars?: number

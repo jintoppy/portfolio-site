@@ -2,6 +2,14 @@ import type { Project } from '../types/project.types'
 
 export const projects: Project[] = [
   {
+    id: 'rank-agent',
+    title: 'Rank Agent - AI-native SEO Platform',
+    description: 'An AI-native SEO platform for agencies, built end-to-end. AI-agent workflows automate website analysis, competitor research, keyword clustering, SEO strategy generation and technical recommendations, with AI-assisted content planning on top of OpenAI, Anthropic and Google Gemini. Currently in beta with SEO agencies.',
+    technologies: ['Next.js', 'React', 'Node.js', 'TypeScript', 'OpenAI', 'Anthropic', 'Google Gemini', 'MCP'],
+    liveUrl: 'https://therankagent.com',
+    featured: true
+  },
+  {
     id: 'protractor-html-screenshot-reporter',
     title: 'Protractor HTML Screenshot Reporter',
     description: 'NPM module that provides HTML test reports with screenshots for Protractor E2E tests. Widely used in the testing community with 66 stars and significant downloads.',

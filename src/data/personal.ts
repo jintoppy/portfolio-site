@@ -1,34 +1,34 @@
 export const personalInfo = {
   name: 'Jinto Jose',
-  title: 'Senior Web Developer',
-  tagline: 'Building scalable web solutions with 11 years of expertise',
+  title: 'Full Stack Engineer',
+  tagline: 'React · Next.js · Node.js · AI-native applications — 14+ years building for scale',
   email: 'jintoppy@gmail.com',
   phone: '+918095867198',
   location: 'Bengaluru, India',
-  resumePdf: '/Jinto-July-2025.pdf',
+  resumePdf: '/Jinto-Aug-2026.pdf',
   profileImage: '/jinto-profile-pic.png',
-  yearsExperience: 11,
+  yearsExperience: 14,
 
   bio: {
-    short: 'Passionate frontend developer with 11 years of experience in modern web technologies, focusing on UI interaction, architecture, and scalable solutions.',
+    short: 'Full Stack Engineer with 14+ years designing, building and scaling enterprise-grade web applications, now focused on AI-native products and agent workflows.',
 
     full: [
-      'Professional in technology with 11 years experience in Web Technologies. Focusing on UI interaction, object-oriented JavaScript, and HTML5, I have worked on products across Financial, Ecommerce, and HR sectors.',
+      'Full Stack Engineer with 14+ years of experience designing, building and scaling enterprise-grade web applications across Financial Services, E-commerce, HR Technology and Customer Support domains. I have led technical initiatives, architected scalable systems, mentored engineering teams and delivered business-critical software.',
 
-      'I have extensive experience with AngularJS, Angular, ReactJS, Redux, RxJS, NodeJS, NestJS, AureliaJS, PWA, NextJS, WebRTC, and modern testing frameworks including Jest, Cypress, and TDD methodologies. My expertise extends to DevOps technologies like Kubernetes, Docker, Jenkins, Helm, and Istio.',
+      'My core is the modern JavaScript and TypeScript ecosystem — React, Next.js, Node.js, NestJS and GraphQL — paired with cloud-native development, distributed application architecture and performance work. On the infrastructure side I have worked extensively with Docker, Kubernetes, Helm, Jenkins, AWS and Azure.',
 
-      'Throughout my career, I have led teams on Product Development and Product Support projects, participated in conferences, given technical sessions, and contributed to several open source projects. I am also a Microsoft Azure certified professional (AZ-900, Az-204) and have delivered corporate training on multiple frontend technologies.',
+      'More recently I build AI-native systems: AI agents and LLM integrations across the OpenAI, Anthropic and Google Gemini APIs, prompt engineering, workflow automation with n8n and CrewAI, and AI-assisted engineering with Claude Code and the Model Context Protocol (MCP).',
 
-      'Always keeping an eye out for architecture and code quality, I maintain an active presence in the developer community through my blog posts on Medium and Dev.to, and continue to be a frequent learner, staying up-to-date with new technologies.'
+      'I currently build Rank Agent, an AI-native SEO platform for agencies, end to end — product discovery, architecture, full stack development, AI integration and deployment. Alongside that I stay active in the developer community as a speaker, corporate trainer, open source contributor and technical writer on Medium and DEV Community.'
     ]
   },
 
   highlights: [
-    '11 years of experience in web technologies',
-    'Microsoft Azure Certified (AZ-900, Az-204)',
+    '14+ years of experience across full stack web engineering',
+    'Building Rank Agent, an AI-native SEO platform (therankagent.com)',
+    'AI agents, LLM integration and workflow automation',
+    'Microsoft Azure Certified (AZ-204, AZ-900)',
     'Conference speaker and corporate trainer',
-    'Active open source contributor',
-    'Led multiple development teams',
-    'Expertise in n8n workflow automation'
+    'Led and mentored teams of 8-10 engineers'
   ]
 }

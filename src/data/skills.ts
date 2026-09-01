@@ -1,6 +1,6 @@
 export type Skill = {
   name: string
-  category: 'frontend' | 'backend' | 'devops' | 'tools' | 'automation' | 'other'
+  category: 'frontend' | 'backend' | 'devops' | 'tools' | 'automation' | 'ai' | 'seo' | 'other'
 }
 
 export const skills: Skill[] = [
@@ -24,6 +24,7 @@ export const skills: Skill[] = [
   { name: 'Node.js', category: 'backend' },
   { name: 'NestJS', category: 'backend' },
   { name: 'GraphQL', category: 'backend' },
+  { name: 'PostgreSQL', category: 'backend' },
   { name: 'Magento', category: 'backend' },
   { name: 'Adobe AEM', category: 'backend' },
   { name: 'REST API', category: 'backend' },
@@ -55,9 +56,25 @@ export const skills: Skill[] = [
   { name: 'TDD', category: 'tools' },
   { name: 'Design Patterns', category: 'tools' },
 
-  // AI & Other
-  { name: 'LangchainJS', category: 'other' },
-  { name: 'CrewAI', category: 'other' },
+  // AI
+  { name: 'AI Agents', category: 'ai' },
+  { name: 'LLM Integration', category: 'ai' },
+  { name: 'Prompt Engineering', category: 'ai' },
+  { name: 'OpenAI API', category: 'ai' },
+  { name: 'Anthropic API', category: 'ai' },
+  { name: 'Google Gemini API', category: 'ai' },
+  { name: 'Claude Code', category: 'ai' },
+  { name: 'Model Context Protocol (MCP)', category: 'ai' },
+  { name: 'CrewAI', category: 'ai' },
+  { name: 'LangchainJS', category: 'ai' },
+
+  // SEO
+  { name: 'Technical SEO', category: 'seo' },
+  { name: 'Core Web Vitals', category: 'seo' },
+  { name: 'Google Search Console', category: 'seo' },
+  { name: 'Google Analytics', category: 'seo' },
+  { name: 'Keyword Research', category: 'seo' },
+  { name: 'Content Strategy', category: 'seo' },
 ]
 
 export const skillCategories = {
@@ -66,5 +83,7 @@ export const skillCategories = {
   automation: 'Automation & Workflows',
   devops: 'DevOps & Cloud',
   tools: 'Tools & Testing',
-  other: 'AI & Emerging Tech'
+  ai: 'AI & LLM Engineering',
+  seo: 'SEO & Growth Engineering',
+  other: 'Other'
 }

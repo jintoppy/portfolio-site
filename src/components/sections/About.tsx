@@ -7,9 +7,9 @@ import { AnimatedSection } from '../ui/AnimatedSection'
 const keyFacts = [
   {
     icon: FiCode,
-    title: '11 Years',
-    subtitle: 'Web Development',
-    description: 'Building scalable solutions across Financial, Ecommerce & HR sectors',
+    title: '14+ Years',
+    subtitle: 'Full Stack Engineering',
+    description: 'Building scalable solutions across Financial Services, Ecommerce, HR Tech & Customer Support',
     color: 'from-blue-500 to-cyan-500'
   },
   {
@@ -22,15 +22,15 @@ const keyFacts = [
   {
     icon: FiAward,
     title: 'Azure Certified',
-    subtitle: 'Professional',
-    description: 'AZ-900 & Az-204 certifications - Cloud & Development expertise',
+    subtitle: 'Developer Associate',
+    description: 'AZ-204 & AZ-900 certifications - Cloud & Development expertise',
     color: 'from-orange-500 to-red-500'
   },
   {
     icon: FiTrendingUp,
-    title: 'n8n Expert',
-    subtitle: 'Automation Specialist',
-    description: 'Building ML pipelines & workflow automation at Narvar',
+    title: 'AI-native Builder',
+    subtitle: 'Rank Agent',
+    description: 'Building an AI-native SEO platform end-to-end - AI agents, LLM workflows & automation',
     color: 'from-green-500 to-emerald-500'
   },
   {
@@ -115,7 +115,7 @@ export function About() {
     <SectionContainer
       id="about"
       title="About Me"
-      subtitle="Hover over the cards to discover what drives my passion for web development"
+      subtitle="Hover over the cards to discover what drives my passion for building software"
     >
       <div className="space-y-12">
         {/* Interactive 3D Cards Grid */}
@@ -131,11 +131,11 @@ export function About() {
         <AnimatedSection animation="fade-up">
           <div className="max-w-3xl mx-auto text-center">
             <p className="text-lg text-[#64748b] dark:text-[#94a3b8] leading-relaxed">
-              I'm a <span className="font-semibold text-[#3b82f6] dark:text-[#60a5fa]">passionate frontend developer</span> from
-              India with <span className="font-semibold text-[#3b82f6] dark:text-[#60a5fa]">11 years of experience</span> in
-              building scalable web solutions. From architecting AI-powered apps with Three.js to automating workflows
-              with n8n, I love pushing the boundaries of what's possible on the web. When I'm not coding, you'll find
-              me training development teams or contributing to open source projects.
+              I'm a <span className="font-semibold text-[#3b82f6] dark:text-[#60a5fa]">full stack engineer</span> from
+              India with <span className="font-semibold text-[#3b82f6] dark:text-[#60a5fa]">14+ years of experience</span> designing,
+              building and scaling enterprise-grade web applications. These days I build AI-native systems - agent workflows,
+              LLM integrations and automation - most of all on Rank Agent, my own SEO platform for agencies. When I'm not
+              shipping, you'll find me training development teams or contributing to open source projects.
             </p>
           </div>
         </AnimatedSection>
@@ -153,6 +153,7 @@ export function About() {
               {/* Timeline Items */}
               <div className="space-y-8">
                 {[
+                  { year: '2026', event: 'Building Rank Agent - AI-native SEO Platform' },
                   { year: '2025', event: 'Sr. Engineer at Narvar - n8n & ML Pipelines' },
                   { year: '2024', event: 'UI Architect at Webtiga - AI & Three.js' },
                   { year: '2021', event: 'Senior Engineer at Scalable Capital - FinTech' },
